@@ -1,0 +1,43 @@
+KFB Export 1.0.0   |   Windows GUI   |   简体中文见下方
+
+Co-created by Blite02 and ttzccccc
+https://github.com/Blite02
+https://github.com/ttzccccc
+
+Thank you to mjiansun for sharing kfb2svs, the folder-based batch workflow
+that inspired this application. https://github.com/mjiansun/kfb2svs
+
+1. Extract the entire ZIP. The GUI is compiled. The converter is separate.
+2. Copy the following matching files from your authorized converter into
+   the x86 folder beside KFBExport.exe.
+      KFbioConverter.exe
+      ImageOperationLib.dll
+      turbojpeg.dll
+3. Start KFBExport.exe. Drop a KFB file or a folder into the window.
+4. Check output paths and choose Start export. Review the results in your
+   viewer before analysis. Keep your original KFB files.
+
+Requires .NET Framework 4.8 and the converter's Visual C++ 2010 SP1 x86
+runtime, including on 64-bit Windows. This GUI is unsigned.
+The default is Skip. Use Rename or a new output folder for a fresh copy.
+Save CSV includes file names and paths. Redact them before sharing.
+
+ChatGPT (OpenAI) assisted with implementation, testing and documentation.
+See LICENSE for the new code and THIRD_PARTY.md for external components.
+https://github.com/Blite02/kfb-export
+
+────────────────────────────────────────
+
+共同创作者　Blite02 和 ttzccccc
+特别感谢原作者 mjiansun 公开 kfb2svs 的文件夹批量转换流程，让用户可以批量调用 KFbioConverter 处理切片。
+
+1. 完整解压压缩包。图形界面已编译，转换器需要另行准备。
+2. 将有权使用的 KFbioConverter.exe、ImageOperationLib.dll 和 turbojpeg.dll 直接放进主程序旁的 x86 文件夹。
+3. 双击 KFBExport.exe，点击右上角“简体中文”，拖入文件或整个文件夹。
+4. 核对目标路径后点击“开始导出”。分析前请在读片软件中检查结果，并保留 KFB 原件。
+
+程序需要 .NET Framework 4.8。原转换器依赖 VC++ 2010 SP1 x86 运行库，64 位电脑也要用 x86 版本。界面程序未做数字签名。
+同名结果默认跳过。重做时请选“自动改名”或新建目录。保存的 CSV 含文件名和路径，请脱敏后再分享。
+
+感谢 ChatGPT（OpenAI）在程序实现、测试验证和文档编写方面提供的帮助。
+新代码许可见 LICENSE，原作者贡献与第三方说明见 THIRD_PARTY.md。

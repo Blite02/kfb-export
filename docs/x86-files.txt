@@ -1,0 +1,9 @@
+Copy the three matching files from your authorized KFbio installation into this folder.
+请将有权使用的以下三个配套文件直接复制到本文件夹。
+
+KFbioConverter.exe
+ImageOperationLib.dll
+turbojpeg.dll
+
+Keep the x86 folder next to KFBExport.exe. Avoid nesting another x86 folder.
+请将本文件夹放在 KFBExport.exe 旁边，不要再套一层 x86。

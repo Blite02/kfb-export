@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite both co-creators when referring to KFB Export. For the original batch workflow, credit mjiansun/kfb2svs separately."
+type: software
+title: "KFB Export"
+version: "1.0.0"
+authors:
+  - family-names: "Blite02"
+    website: "https://github.com/Blite02"
+  - family-names: "ttzccccc"
+    website: "https://github.com/ttzccccc"
+repository-code: "https://github.com/Blite02/kfb-export"
+license: MIT
+abstract: "A bilingual Windows desktop interface for batch KFB to SVS conversion with a separately supplied KFbio converter."
+keywords:
+  - KFB
+  - SVS
+  - whole-slide imaging
+  - digital pathology
